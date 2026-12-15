@@ -298,7 +298,7 @@ with st.container(key="site_nav"):
 
     with nav[2]:
         st.page_link(
-            "http://localhost:8503",
+            "https://tasneemu-13-crimevision-ai-app-f8ul1a.streamlit.app/",
             label="FORENSIC ASSISTANCE",
             icon="🔍",
         )
