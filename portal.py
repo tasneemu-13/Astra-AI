@@ -291,7 +291,7 @@ with st.container(key="site_nav"):
 
     with nav[1]:
         st.page_link(
-            "http://localhost:8502",
+            "https://astra-ai-two-alpha.vercel.app/",
             label="JUDICIAL ANALYTICS",
             icon="⚖️",
         )
